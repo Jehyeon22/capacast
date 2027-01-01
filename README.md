@@ -141,7 +141,6 @@ macOS에서는 LightGBM과 Chronos(PyTorch)를 한 노트북에서 함께 불러
 | `src/capacast/` | 데이터를 읽고 정리하는 코드 |
 | `notebooks/` | 분석과 모델 |
 | `results/` | 점수표와 추천 결과 |
-| `experiments/claude_prototypes/` | AI 도구(Claude)로 작성한 실험 코드와 기록 |
 
 ## 다음 할 일
 
