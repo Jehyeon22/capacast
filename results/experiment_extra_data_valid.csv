@@ -1,0 +1,9 @@
+model,train_data,quantile_loss,mae,coverage,seeds,train_seconds_cpu,note
+L1 LightGBM,bitbrains,0.0678,0.2297,0.7254,,,same rows as L2/L3
+L1 LightGBM,bitbrains+rnd,0.0663,0.2407,0.7998,,,same rows as L2/L3
+L2 MLP,bitbrains,0.0693,,,3,3,mean of seeds 0.0716/0.0683/0.0680
+L2 MLP,bitbrains+rnd,0.0738,,,3,8,mean of seeds 0.0792/0.0713/0.0708
+L3 LSTM,bitbrains,0.0767,0.2553,0.8218,1,297,
+L3 LSTM,bitbrains+rnd,0.0811,,,3,586,max 30 epochs; mean of seeds 0.0858/0.0754/0.0822 (best epoch 12/6/7)
+L1 LightGBM,bitbrains+azure2000,0.0701,0.2344,0.7397,,,same rows as L2/L3; azure 2000 random VMs
+L2 MLP,bitbrains+azure2000,0.0773,,,3,24,mean of seeds 0.0870/0.0697/0.0752

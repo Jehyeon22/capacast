@@ -1,0 +1,5 @@
+model,train_data,intrahour_inputs,quantile_loss,mae,coverage,seeds,note
+L1 LightGBM,bitbrains,no,0.0678,0.2297,0.7254,,same rows as L2/L3
+L1 LightGBM,bitbrains,yes,0.0677,0.2342,0.7299,,+ hourly max/std from 5-min raw (4 features)
+L2 MLP,bitbrains,no,0.0693,,,3,seeds 0.0716/0.0683/0.0680
+L2 MLP,bitbrains,yes,0.0697,,,3,+ 24 hourly max + 24 hourly std; seeds 0.0711/0.0691/0.0689

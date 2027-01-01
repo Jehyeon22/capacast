@@ -1,0 +1,31 @@
+[project]
+name = "capacast"
+version = "0.1.0"
+description = "서버의 필요 vCPU를 예측하고 알맞은 크기를 추천하는 프로젝트"
+readme = "README.md"
+authors = [
+    { name = "Jihyeon Lee" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pyarrow>=27.0.0",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+capacast = "capacast:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "chronos-forecasting>=3.0",
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.7.0",
+]

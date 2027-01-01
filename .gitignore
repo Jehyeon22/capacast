@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.ipynb_checkpoints/
+
+# 예측값 파일 (크기가 큼)
+results/*_pred_valid.csv
+results/*_pred_test.csv
+
+# 추가 데이터와 실험 중간 파일 (원본은 Hugging Face에서 다시 받을 수 있음)
+data/bitbrains_rnd_gifteval/
+data/derived/
+data/azure_vm_2017/
+
+# 원본 데이터 (README의 방법으로 내려받음)
+data/bitbrains
