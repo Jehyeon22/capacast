@@ -43,7 +43,7 @@
 | L1 LightGBM | 1, 2, 7일 전 값, 최근 하루의 평균과 최댓값, 꺼져 있던 시간의 비율, 시각, 요일, 서버 스펙으로 학습합니다. 서버마다 크기가 달라 평균 사용량으로 나눠 학습합니다. |
 | Chronos-3 mini | 미리 학습된 [시계열 모델](https://huggingface.co/amazon/chronos-3-mini)입니다. 추가 학습 없이 비교 대상으로만 사용했습니다. |
 
-작은 신경망(MLP)과 LSTM도 시험했지만 채택하지 않았습니다. 같은 조건의 검증 점수가 LightGBM 0.0678, MLP 0.0687(5개 평균), LSTM 0.0767이었습니다. 다른 데이터 추가, 손실 가중치 등의 실험은 [실험 기록](experiments/claude_prototypes/README.md)에 있습니다.
+작은 신경망(MLP)과 LSTM도 시험했지만 채택하지 않았습니다. 같은 조건의 검증 점수가 LightGBM 0.0678, MLP 0.0687(5개 평균), LSTM 0.0767이었습니다. 다른 데이터 추가, 손실 가중치 등의 실험은 [실험 기록](experiments/prototypes/README.md)에 있습니다.
 
 ## 예측 결과
 
@@ -141,6 +141,7 @@ macOS에서는 LightGBM과 Chronos(PyTorch)를 한 노트북에서 함께 불러
 | `src/capacast/` | 데이터를 읽고 정리하는 코드 |
 | `notebooks/` | 분석과 모델 |
 | `results/` | 점수표와 추천 결과 |
+| `experiments/prototypes/` | 여러 방법을 비교한 실험 코드와 기록 |
 
 ## 다음 할 일
 
