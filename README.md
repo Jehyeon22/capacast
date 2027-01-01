@@ -216,3 +216,7 @@ macOS에서는 LightGBM과 Chronos(PyTorch)를 한 노트북에서 함께 불러
 
 - S. Shen, V. van Beek, A. Iosup, "Statistical Characterization of Business-Critical Workloads Hosted in Cloud Datacenters", CCGrid 2015
 - [Chronos](https://github.com/amazon-science/chronos-forecasting)
+
+## 라이선스
+
+코드는 [MIT 라이선스](LICENSE)로 공개합니다. Bitbrains 데이터는 이 저장소에 포함되어 있지 않으며, 위 출처의 이용 조건을 따릅니다.
